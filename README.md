@@ -23,6 +23,18 @@ A análise busca transformar os dados disponíveis em informações que possam a
 
 ---
 
+## Fonte dos dados
+
+Os dados utilizados neste projeto são provenientes do **Brazilian E-Commerce Public Dataset by Olist**, disponibilizado publicamente no Kaggle.
+
+O dataset contém informações de pedidos realizados na Olist entre 2016 e 2018, incluindo dados de clientes, pedidos, produtos, pagamentos, logística, sellers, localização e avaliações.
+
+**Fonte:** [Brazilian E-Commerce Public Dataset by Olist — Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+Os arquivos de dados não foram versionados neste repositório. Eles devem ser disponibilizados localmente na pasta `data/` para execução do notebook.
+
+---
+
 ## Estrutura do projeto
 
 ```text
